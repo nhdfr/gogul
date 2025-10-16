@@ -1,0 +1,27 @@
+package pages
+
+templ Home() {
+    <html>
+        <head>
+            <title>SearchLite</title>
+            <link href="/static/style.css" rel="stylesheet" />
+        </head>
+        <body class="p-4">
+            <h1> SearchLite</h1>
+            <form action="/redirect" method="GET" class="space-y-2">
+                <input type="text" name="q" placeholder="Search..." required />
+
+                <div>
+                    <label><input type="checkbox" name="noai" /> Disable AI Overview</label><br/>
+                    <label><input type="checkbox" name="pdf" /> PDFs only</label><br/>
+                    <label><input type="checkbox" name="csv" /> CSV only</label><br/>
+                    <label><input type="checkbox" name="reddit" /> Reddit only</label>
+                </div>
+
+                <button type="submit">Search</button>
+            </form>
+        </body>
+    </html>
+    <script src="https://cdn.tailwindcss.com"></script>
+}
+
